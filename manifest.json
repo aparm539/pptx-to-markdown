@@ -1,0 +1,12 @@
+{
+  "id": "pptx-to-markdown",
+  "name": "PPTX to Markdown",
+  "version": "0.1.0",
+  "description": "Convert PowerPoint files into Markdown notes with embedded images via a Python helper script.",
+  "author": "Sunny",
+  "authorUrl": "",
+  "isDesktopOnly": true,
+  "main": "main.js"
+
+}
+

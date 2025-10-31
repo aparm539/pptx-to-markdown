@@ -1,0 +1,7 @@
+/dist
+/node_modules
+/python/.venv
+/python/__pycache__
+*.pptx
+.venv
+npm-cache/
